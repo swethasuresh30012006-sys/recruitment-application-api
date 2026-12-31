@@ -1,0 +1,6 @@
+field_name,type,description,constraint
+application_id,string,Unique synthetic application identifier,Required; unique
+role,string,Recruitment role applied for,Required; non-empty
+status,string,Current application status,"Submitted, Under Review, Shortlisted, Rejected"
+submitted_date,date,Submission date in ISO YYYY-MM-DD format,Required; valid date
+reviewer_role,string,Role of reviewer assigned,HR or Technical

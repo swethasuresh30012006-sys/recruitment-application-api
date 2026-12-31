@@ -1,0 +1,25 @@
+application_id,role,status,submitted_date,reviewer_role
+APP-1001,Java Developer,Submitted,2026-12-01,HR
+APP-1002,Frontend Developer,Under Review,2026-12-02,Technical
+APP-1003,Full Stack Developer,Shortlisted,2026-12-03,Technical
+APP-1004,Data Analyst,Rejected,2026-12-04,HR
+APP-1005,Backend Developer,Submitted,2026-12-05,HR
+APP-1006,Java Developer,Under Review,2026-12-06,Technical
+APP-1007,UI Developer,Shortlisted,2026-12-07,Technical
+APP-1008,QA Engineer,Submitted,2026-12-08,HR
+APP-1009,Data Analyst,Under Review,2026-12-09,Technical
+APP-1010,Frontend Developer,Rejected,2026-12-10,HR
+APP-1011,Java Developer,Submitted,2026-12-11,HR
+APP-1012,Backend Developer,Shortlisted,2026-12-12,Technical
+APP-1013,Full Stack Developer,Under Review,2026-12-13,Technical
+APP-1014,QA Engineer,Submitted,2026-12-14,HR
+APP-1015,UI Developer,Rejected,2026-12-15,HR
+APP-1016,Data Analyst,Submitted,2026-12-16,HR
+APP-1017,Java Developer,Shortlisted,2026-12-17,Technical
+APP-1018,Backend Developer,Under Review,2026-12-18,Technical
+APP-1019,Frontend Developer,Submitted,2026-12-19,HR
+APP-1020,QA Engineer,Rejected,2026-12-20,HR
+APP-1021,Full Stack Developer,Submitted,2026-12-21,HR
+APP-1022,Data Analyst,Shortlisted,2026-12-22,Technical
+APP-1023,UI Developer,Under Review,2026-12-23,Technical
+APP-1024,Java Developer,Submitted,2026-12-24,HR

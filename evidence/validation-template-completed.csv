@@ -1,0 +1,6 @@
+test_case,input,expected_result,observed_result,evidence
+Normal list,GET /api/applications,HTTP 200; 24 baseline records,Automated test asserts 200 and count 24,Run npm test; terminal output
+Valid create,POST valid 5-field JSON,HTTP 201; record created,Automated test checks response code,Run npm test; terminal output
+Invalid status,POST status=Unknown,HTTP 400 validation error,Automated test checks response code,Run npm test; terminal output
+Missing field,POST without application_id,HTTP 400 missing field error,Automated test checks response code,Run npm test; terminal output
+Unknown ID,GET /api/applications/DOES-NOT-EXIST/status,HTTP 404 not found,Automated test checks response code,Run npm test; terminal output

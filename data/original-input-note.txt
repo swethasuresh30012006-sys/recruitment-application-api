@@ -1,0 +1,1 @@
+Original practice input recreated as a clearly labeled synthetic baseline because the uploaded PDFs describe practice-data.csv but do not include the CSV itself. 24 records, 5 documented fields. No real candidate data.
